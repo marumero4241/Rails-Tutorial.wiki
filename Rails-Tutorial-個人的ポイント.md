@@ -13,5 +13,8 @@
 
  - default_scope -> { order(created_at: :desc) }
    rails5からはrubyの構文でsqlを操作できる。
+
+ - `<ol class="microposts"></ol>`
+   olは順序のあるリストを作りliは順序がない
    
 
