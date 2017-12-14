@@ -10,5 +10,8 @@
    #不明点
    - 複合インデックスとは何か、複合することでどうなるのか？
    - add_indexについて調べると良さそう
+
+ - default_scope -> { order(created_at: :desc) }
+   rails5からはrubyの構文でsqlを操作できる。
    
 
