@@ -16,5 +16,10 @@
 
  - `<ol class="microposts"></ol>`
     - olは順序のあるリストを作りliは順序がない
-   
+
+# 14章
+
+ - has_many :following, through: :active_relationships, source: :followed
+  - sourceを使ってfollowingの配列の元はfollowedだと教えている.
+
 
