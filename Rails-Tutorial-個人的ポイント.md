@@ -19,7 +19,7 @@
 
 # 14章
 
- - has_many :following, through: :active_relationships, source: :followed
+ - has_many :following, through: :active_relationships, source: :followed<br/>
   　- sourceを使ってfollowingの配列の元はfollowedだと教えている.
 
 
