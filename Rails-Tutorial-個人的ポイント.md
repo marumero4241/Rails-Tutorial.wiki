@@ -21,5 +21,7 @@
 
  - has_many :following, through: :active_relationships, source: :followed<br/>
    - sourceを使ってfollowingの配列の元はfollowedだと教えている.
-
+ 
+ - routes memberメソッド
+   - memeberを使うことによってvalueを含むURLを扱うようになる。
 
