@@ -1,0 +1,1 @@
+ - will_paginateを使ってpagninateを作る際の何をどうした描画できるのかがよくわからない。feed_itemsとusersの違いが理解できない。
